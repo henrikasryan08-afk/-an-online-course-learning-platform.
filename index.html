@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduLearn - Online Learning | Օնլայն ուսուցման հարթակ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+
+        <a href="#home" class="logo">Edu<span>Learn.</span></a>
+
+        <ul class="nav-links">
+            <li><a href="#home" data-lang="home">Գլխավոր</a></li>
+            <li><a href="#courses" data-lang="courses">Դասընթացներ</a></li>
+            <li><a href="#about" data-lang="about">Մեր մասին</a></li>
+            <li><a href="#benefits" data-lang="benefits">Առավելություններ</a></li>
+            <li><a href="#contact" data-lang="contact">Կապ</a></li>
+        </ul>
+
+        <div class="nav-right">
+
+            <button class="lang-btn" onclick="changeLanguage('hy')">
+                🇦🇲 Հայերեն
+            </button>
+
+            <button class="lang-btn" onclick="changeLanguage('en')">
+                🇬🇧 English
+            </button>
+
+        </div>
+
+    </nav>
+</header>
+
+
+
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <span class="tag" data-lang="tag">
+            ՔՈ ԿՐԹՈՒԹՅՈՒՆԸ՝ ՔՈ ԱՊԱԳԱՆ
+        </span>
+
+        <h1 data-lang="title">
+            Սովորիր այսօր, հաջողիր վաղը։
+        </h1>
+
+        <p data-lang="description">
+            Բացահայտիր նոր մասնագիտական հնարավորություններ մեր գործնական օնլայն
+            դասընթացների միջոցով։ Զարգացրու գիտելիքներդ փորձառու մասնագետների
+            ուղղությամբ և վստահորեն հասիր նոր նպատակների։
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#courses" class="main-btn" data-lang="start">
+                Դիտել դասընթացները →
+            </a>
+
+            <a href="#about" class="outline-btn" data-lang="more">
+                Իմանալ ավելին
+            </a>
+        </div>
+
+        <div class="hero-stats">
+
+            <div>
+                <h2>1000+</h2>
+                <p data-lang="students">Ակտիվ ուսանող</p>
+            </div>
+
+            <div>
+                <h2>50+</h2>
+                <p data-lang="online">Օնլայն դասընթաց</p>
+            </div>
+
+            <div>
+                <h2>24/7</h2>
+                <p data-lang="access">Շուրջօրյա հասանելիություն</p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="hero-image">
+        <div class="hero-icon">🎓</div>
+        <h2>EduLearn</h2>
+        <p data-lang="imageText">Սովորիր առանց սահմանների՝ ցանկացած վայրից</p>
+
+        <div class="floating">
+            ⭐ 4.9/5
+        </div>
+    </div>
+
+</section>
+
+
+
+
+<section class="courses section" id="courses">
+
+    <div class="section-title">
+        <span data-lang="courseLabel">ՄԵՐ ԴԱՍԸՆԹԱՑՆԵՐԸ</span>
+        <h2 data-lang="courseTitle">Ընտրիր քո ապագա մասնագիտությունը</h2>
+        <p data-lang="courseDescription">
+            Սովորիր պահանջված հմտություններ, կատարիր գործնական առաջադրանքներ և
+            զարգացրու քո կարողությունները քայլ առ քայլ։
+        </p>
+    </div>
+
+    <div class="course-container">
+
+        <div class="course-card">
+            <div class="course-image purple">💻</div>
+            <div class="course-content">
+                <span data-lang="cat1">Ծրագրավորում</span>
+                <h3 data-lang="course1">Վեբ ծրագրավորում</h3>
+                <p data-lang="desc1">
+                    Սովորիր ժամանակակից կայքերի ստեղծում՝ HTML5, CSS3 և JavaScript-ի
+                    գործնական կիրառմամբ ու իրական նախագծերով։
+                </p>
+                <div class="course-info">
+                    <span data-lang="lesson1">24 դաս</span>
+                    <span data-lang="level1">Սկսնակ</span>
+                </div>
+                <a href="#contact" data-lang="details">Մանրամասն →</a>
+            </div>
+        </div>
+
+        <div class="course-card">
+            <div class="course-image green">📊</div>
+            <div class="course-content">
+                <span data-lang="cat2">Բիզնես</span>
+                <h3 data-lang="course2">Բիզնեսի կառավարում</h3>
+                <p data-lang="desc2">
+                    Սովորիր բիզնեսի կառավարման, ռազմավարական պլանավորման,
+                    թիմի ղեկավարման և ռեսուրսների արդյունավետ բաշխման հիմունքները։
+                </p>
+                <div class="course-info">
+                    <span data-lang="lesson2">18 դաս</span>
+                    <span data-lang="level2">Միջին</span>
+                </div>
+                <a href="#contact" data-lang="details">Մանրամասն →</a>
+            </div>
+        </div>
+
+        <div class="course-card">
+            <div class="course-image pink">🎨</div>
+            <div class="course-content">
+                <span data-lang="cat3">Դիզայն</span>
+                <h3 data-lang="course3">Գրաֆիկ դիզայն</h3>
+                <p data-lang="desc3">
+                    Զարգացրու քո ստեղծագործական հմտությունները՝ սովորելով
+                    կոմպոզիցիա, գունային ներդաշնակություն, տպագրություն և բրենդինգ։
+                </p>
+                <div class="course-info">
+                    <span data-lang="lesson3">20 դաս</span>
+                    <span data-lang="level3">Սկսնակ</span>
+                </div>
+                <a href="#contact" data-lang="details">Մանրամասն →</a>
+            </div>
+        </div>
+
+        <div class="course-card">
+            <div class="course-image orange">📱</div>
+            <div class="course-content">
+                <span data-lang="cat4">Մարքեթինգ</span>
+                <h3 data-lang="course4">Digital Marketing</h3>
+                <p data-lang="desc4">
+                    Սովորիր թվային մարքեթինգի հիմունքները, սոցիալական ցանցերի
+                    առաջխաղացումը, բովանդակության ստեղծումը և գովազդային արշավները։
+                </p>
+                <div class="course-info">
+                    <span data-lang="lesson4">16 դաս</span>
+                    <span data-lang="level4">Սկսնակ</span>
+                </div>
+                <a href="#contact" data-lang="details">Մանրամասն →</a>
+            </div>
+        </div>
+
+        <div class="course-card">
+            <div class="course-image blue">📈</div>
+            <div class="course-content">
+                <span data-lang="cat5">Տվյալներ</span>
+                <h3 data-lang="course5">Data Analysis</h3>
+                <p data-lang="desc5">
+                    Սովորիր տվյալների հավաքագրում, մաքրում, վիզուալիզացիա և
+                    վերլուծություն՝ հիմնավորված որոշումներ կայացնելու համար։
+                </p>
+                <div class="course-info">
+                    <span data-lang="lesson5">22 դաս</span>
+                    <span data-lang="level5">Միջին</span>
+                </div>
+                <a href="#contact" data-lang="details">Մանրամասն →</a>
+            </div>
+        </div>
+
+        <div class="course-card">
+            <div class="course-image yellow">🌍</div>
+            <div class="course-content">
+                <span data-lang="cat6">Լեզուներ</span>
+                <h3 data-lang="course6">Անգլերեն լեզու</h3>
+                <p data-lang="desc6">
+                    Զարգացրու անգլերենի քո գիտելիքները՝ բարելավելով խոսակցական
+                    խոսքը, ընթերցանությունը, լսողական ընկալումը և բառապաշարը։
+                </p>
+                <div class="course-info">
+                    <span data-lang="lesson6">30 դաս</span>
+                    <span data-lang="level6">Բոլոր մակարդակները</span>
+                </div>
+                <a href="#contact" data-lang="details">Մանրամասն →</a>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+<section class="about section" id="about">
+
+    <div class="about-image">
+        <div>📚</div>
+        <span>EduLearn</span>
+    </div>
+
+    <div class="about-content">
+
+        <span class="small-title" data-lang="aboutLabel">ՄԵՐ ՄԱՍԻՆ</span>
+
+        <h2 data-lang="aboutTitle">
+            Կրթությունը հաջողության ճանապարհն է։
+        </h2>
+
+        <p data-lang="aboutText">
+            EduLearn-ը ժամանակակից օնլայն ուսուցման հարթակ է, որի նպատակն է
+            որակյալ կրթությունը դարձնել մատչելի և հասանելի բոլորի համար։ Մենք
+            առաջարկում ենք տարբեր ոլորտների գործնական դասընթացներ, որոնք
+            օգնում են սկսնակներին և մասնագետներին ձեռք բերել նոր գիտելիքներ,
+            ամրապնդել հմտությունները և վստահորեն առաջ շարժվել կարիերայում։
+        </p>
+
+        <ul>
+            <li data-lang="point1">✓ Որակյալ և կառուցվածքային ուսումնական նյութեր</li>
+            <li data-lang="point2">✓ Սովորելու ազատ և ճկուն գրաֆիկ</li>
+            <li data-lang="point3">✓ Ժամանակակից ու գործնական ուսուցման մեթոդներ</li>
+            <li data-lang="point4">✓ Անհատական առաջընթացի հետևում և աջակցություն</li>
+        </ul>
+
+        <a href="#contact" class="main-btn" data-lang="join">
+            Միացիր մեզ →
+        </a>
+
+    </div>
+
+</section>
+
+
+
+
+<section class="benefits section" id="benefits">
+
+    <div class="section-title">
+        <span data-lang="benefitLabel">ՄԵՐ ԱՌԱՎԵԼՈՒԹՅՈՒՆՆԵՐԸ</span>
+        <h2 data-lang="benefitTitle">Ինչու՞ ընտրել մեզ</h2>
+        <p data-lang="benefitDescription">
+            Մենք ստեղծել ենք հարմարավետ, մոտիվացնող և արդյունավետ
+            ուսումնական միջավայր՝ քո շարունակական աճի համար։
+        </p>
+    </div>
+
+    <div class="benefit-container">
+
+        <div class="benefit-card">
+            <div>⏰</div>
+            <h3 data-lang="benefit1">Ազատ ժամանակացույց</h3>
+            <p data-lang="benefitDesc1">
+                Սովորիր քեզ հարմար ժամանակ և տեմպով՝ առանց օրվա խիստ գրաֆիկին կաշկանդվելու։
+            </p>
+        </div>
+
+        <div class="benefit-card">
+            <div>🌐</div>
+            <h3 data-lang="benefit2">Սովորիր ամենուր</h3>
+            <p data-lang="benefitDesc2">
+                Մուտք գործիր դասերին համակարգչով, պլանշետով կամ հեռախոսով՝ ցանկացած վայրից։
+            </p>
+        </div>
+
+        <div class="benefit-card">
+            <div>🎓</div>
+            <h3 data-lang="benefit3">Որակյալ կրթություն</h3>
+            <p data-lang="benefitDesc3">
+                Ստացիր հստակ, արդիական և գործնականում կիրառելի գիտելիքներ ոլորտի մասնագետներից։
+            </p>
+        </div>
+
+        <div class="benefit-card">
+            <div>🚀</div>
+            <h3 data-lang="benefit4">Անձնական զարգացում</h3>
+            <p data-lang="benefitDesc4">
+                Բացահայտիր նոր հնարավորություններ, զարգացրու ինքնավստահությունդ և հասիր նոր բարձունքների։
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+<section class="statistics">
+
+    <div>
+        <h2>1000+</h2>
+        <p data-lang="stat1">Հաջողակ ուսանող</p>
+    </div>
+
+    <div>
+        <h2>50+</h2>
+        <p data-lang="stat2">Մշակված դասընթաց</p>
+    </div>
+
+    <div>
+        <h2>20+</h2>
+        <p data-lang="stat3">Փորձառու մասնագետ</p>
+    </div>
+
+    <div>
+        <h2>95%</h2>
+        <p data-lang="stat4">Դրական գնահատականներ</p>
+    </div>
+
+</section>
+
+
+
+
+<section class="contact section" id="contact">
+
+    <div class="section-title">
+        <span data-lang="contactLabel">ԿԱՊ ՄԵԶ ՀԵՏ</span>
+        <h2 data-lang="contactTitle">Սկսիր քո ուսումնական ճանապարհը</h2>
+        <p data-lang="contactDescription">
+            Լրացրու հայտը, ընտրիր հետաքրքրող ուղղությունը և կապ հաստատիր մեզ հետ։
+        </p>
+    </div>
+
+    <div class="contact-container">
+
+        <div class="contact-info">
+            <h3 data-lang="contactInfo">Մենք պատրաստ ենք օգնել քեզ</h3>
+
+            <p data-lang="contactText">
+                Ունե՞ս հարցեր մեր դասընթացների ծրագրերի, գրանցման կամ
+                ուսուցման ձևաչափի վերաբերյալ։ Գրիր մեզ, և մեր թիմը
+                սիրով կպատասխանի քո բոլոր հարցերին։
+            </p>
+
+            <p>📧 info@edulearn.com</p>
+            <p data-lang="location">📍 Երևան, Հայաստան</p>
+            <p data-lang="hours">🕒 Երկուշաբթի - Ուրբաթ, 09:00 - 18:00</p>
+        </div>
+
+        <form id="contactForm">
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Անուն Ազգանուն"
+                data-placeholder="name"
+                required
+            >
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Էլեկտրոնային փոստ"
+                data-placeholder="email"
+                required
+            >
+
+            <input
+                type="text"
+                id="subject"
+                placeholder="Թեմա (օրինակ՝ Վեբ ծրագրավորում)"
+                data-placeholder="subject"
+                required
+            >
+
+            <textarea
+                id="message"
+                placeholder="Գրեք ձեր հարցը կամ հաղորդագրությունը..."
+                data-placeholder="message"
+                required
+            ></textarea>
+
+            <button type="submit" class="main-btn" data-lang="send">
+                Ուղարկել հաղորդագրությունը →
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+
+
+
+<footer>
+
+    <div class="footer-container">
+
+        <div>
+            <a href="#home" class="logo footer-logo">
+                Edu<span>Learn.</span>
+            </a>
+
+            <p data-lang="footerText">
+                Գիտելիքը քո ապագայի լավագույն ներդրումն է։ Սովորիր
+                ամեն օր, զարգացրու նոր հմտություններ և վստահորեն
+                հասիր քո նպատակներին։
+            </p>
+        </div>
+
+        <div>
+            <h3 data-lang="quickLinks">Արագ հղումներ</h3>
+            <a href="#home" data-lang="home">Գլխավոր</a>
+            <a href="#courses" data-lang="courses">Դասընթացներ</a>
+            <a href="#about" data-lang="about">Մեր մասին</a>
+            <a href="#contact" data-lang="contact">Կապ</a>
+        </div>
+
+        <div>
+            <h3 data-lang="footerContact">Կապ</h3>
+            <p>info@edulearn.com</p>
+            <p data-lang="location">Երևան, Հայաստան</p>
+            <p data-lang="hours">Երկուշաբթի - Ուրբաթ, 09:00 - 18:00</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p data-lang="copyright">
+            © 2026 | Henrik Asryan | Բոլոր իրավունքները պաշտպանված են։
+        </p>
+    </div>
+
+</footer>
+
+
+<script src="js.js"></script>
+
+</body>
+</html>
